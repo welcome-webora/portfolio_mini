@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Реклама сайта</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Шрифт Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF4EF;
+    }
+    .text-dark-brown { color: #3B2F2F; }
+    .bg-light-beige { background-color: #F5EBDD; }
+    .bg-button-brown { background-color: #8B5E3C; }
+    .bg-button-brown:hover { background-color: #6B3E23; }
+  </style>
+</head>
+<body class="text-dark-brown">
+
+  <!-- Шапка -->
+<header class="bg-white shadow py-4 sticky top-0 z-50">
+  <div class="container mx-auto px-6 flex justify-between items-center">
+    <!-- Логотип -->
+    <div class="flex items-center space-x-2">
+      <img src="лого.jpg" alt="Логотип WEBORA" class="h-8 w-8">
+      <h1 class="text-2xl font-bold text-dark-brown">WEBORA</h1>
+    </div>
+
+    <!-- Кнопка для мобилок -->
+    <button id="menu-btn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
+      <span class="block w-6 h-0.5 bg-dark-brown"></span>
+      <span class="block w-6 h-0.5 bg-dark-brown"></span>
+      <span class="block w-6 h-0.5 bg-dark-brown"></span>
+    </button>
+
+    <!-- Навигация -->
+    <nav id="menu" class="hidden md:flex space-x-6">
+      <a href="#home" class="text-dark-brown hover:text-yellow-700">Главная</a>
+      <a href="#courses" class="text-dark-brown hover:text-yellow-700">О сайте</a>
+      <a href="#about" class="text-dark-brown hover:text-yellow-700">О нас</a>
+      <a href="#contact" class="text-dark-brown hover:text-yellow-700">Контакты</a>
+    </nav>
+  </div>
+
+  <!-- Мобильное меню -->
+  <div id="mobile-menu" class="hidden md:hidden bg-light-beige p-4 space-y-3">
+    <a href="#home" class="block text-dark-brown hover:text-yellow-700">Главная</a>
+    <a href="#courses" class="block text-dark-brown hover:text-yellow-700">О сайте</a>
+    <a href="#about" class="block text-dark-brown hover:text-yellow-700">О нас</a>
+    <a href="#contact" class="block text-dark-brown hover:text-yellow-700">Контакты</a>
+  </div>
+</header>
+
+<!-- Главный блок -->
+<section id="home" class="bg-light-beige py-20 text-center px-4">
+  <h2 class="text-3xl md:text-4xl font-bold mb-4">Делаем сайты на любой вкус</h2>
+  <p class="text-base md:text-lg mb-6">Тут мог быть ваш контент</p>
+  <a href="#contact" class="inline-block text-white bg-button-brown px-6 py-3 rounded-full text-lg font-semibold transition duration-300">
+    Заказать сайт
+  </a>
+</section>
+
+<!-- Сайты -->
+<section id="courses" class="py-16 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h3 class="text-2xl md:text-3xl font-semibold text-center mb-12">Минимализм</h3>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Карточки сайтов-->
+      <div class="bg-white rounded-xl shadow p-6 transition transform hover:-translate-y-2 hover:shadow-lg">
+        <h4 class="text-lg md:text-xl font-bold mb-2">MINI для всех</h4>
+        <p class="text-sm mb-4">Превилегии минимализма в создании сайтов.</p>
+        <a href="mini.html" class="text-dark-brown hover:text-yellow-700 font-semibold">Подробнее</a>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6 transition transform hover:-translate-y-2 hover:shadow-lg">
+        <h4 class="text-lg md:text-xl font-bold mb-2">COLOR-BOOM</h4>
+        <p class="text-sm mb-4">Сочетание цветов и оттенков</p>
+        <a href="color.html" class="text-dark-brown hover:text-yellow-700 font-semibold">Подробнее</a>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-6 transition transform hover:-translate-y-2 hover:shadow-lg">
+        <h4 class="text-lg md:text-xl font-bold mb-2">Эстетика и брендинг</h4>
+        <p class="text-sm mb-4">Минимализм как часть бренд-стратегии</p>
+        <a href="brand.html" class="text-dark-brown hover:text-yellow-700 font-semibold">Подробнее</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- О нас -->
+<section id="about" class="py-20 bg-white px-4">
+  <div class="max-w-7xl mx-auto">
+    <h3 class="text-2xl md:text-3xl font-semibold mb-6 text-left">О нас</h3>
+    <div class="text-base md:text-lg leading-relaxed text-left space-y-6 italic">
+      <p>
+       Когда я создаю сайт, всё начинается с вас. Вы присылаете мне идеи, примеры, фотографии, цвета – всё, что откликается внутри. 
+      </p>
+      <p>
+        Я внимательно вникаю в то, что вы хотите передать. Слушаю, задаю вопросы, уточняю детали. Вместе мы описываем не просто сайт – а атмосферу, мечту, ощущения.
+      </p>
+      <p>
+        Ваша уникальность – это отправная точка. А я помогаю перевести её в визуальный стиль.
+      </p>
+    </div>
+    <p class="mt-10 font-medium text-right not-italic">
+      WEBORA – автор вашего дизайна.
+    </p>
+  </div>
+</section>
+
+<!-- Контакты -->
+<section id="contact" class="py-20 bg-light-beige text-center px-4">
+  <div class="max-w-xl mx-auto">
+    <h3 class="text-2xl md:text-3xl font-semibold mb-6">Связаться с нами</h3>
+    <a href="https://t.me/webora_site" target="_blank" class="block my-4 text-dark-brown hover:text-red-500 transition-colors duration-200 underline hover:no-underline">
+      Мы в Telegram
+    </a>
+
+    <p class="mb-4">Будем рады помочь – просто оставьте сообщение.</p>
+    <form action="https://formspree.io/f/mnnzqpyp" method="POST" class="space-y-4">
+      <input type="text" name="name" placeholder="Ваше имя" class="w-full p-3 rounded border border-gray-300" required />
+      <input type="email" name="email" placeholder="Email" class="w-full p-3 rounded border border-gray-300" required />
+      <textarea name="message" placeholder="Ваш вопрос" class="w-full p-3 rounded border border-gray-300" required></textarea>
+      <button type="submit" class="bg-button-brown text-white px-6 py-3 rounded-full font-semibold hover:bg-opacity-90">Отправить</button>
+    </form>
+  </div>
+</section>
+
+<!-- Скрипт для мобильного меню -->
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>

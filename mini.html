@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINI для всех</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Шрифт Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF4EF;
+    }
+    .text-dark-brown { color: #3B2F2F; }
+    .bg-light-beige { background-color: #F5EBDD; }
+    .bg-button-brown { background-color: #8B5E3C; }
+    .bg-button-brown:hover { background-color: #6B3E23; }
+  </style>
+</head>
+<body class="text-dark-brown">
+
+  <!-- Шапка -->
+  <header class="bg-white shadow py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <!-- Логотип -->
+      <div class="flex items-center space-x-2">
+      <img src="лого.jpg" alt="Логотип WEBORA" class="h-8 w-8">
+      <h1 class="text-2xl font-bold text-dark-brown">WEBORA</h1>
+    </div>
+
+      <!-- Кнопка для мобилок -->
+      <button id="menu-btn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+      </button>
+
+      <!-- Навигация -->
+      <nav id="menu" class="hidden md:flex space-x-6">
+        <a href="../index.html#home" class="text-dark-brown hover:text-yellow-700">Главная</a>
+      </nav>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-light-beige p-4 space-y-3">
+      <a href="../index.html#home" class="block text-dark-brown hover:text-yellow-700">Главная</a>
+    </div>
+  </header>
+
+  <!-- Контент -->
+  <section class="py-16 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-left">MINI для всех</h2>
+
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        Минимализм — это способ говорить только главное, не перегружая, не отвлекая, не утомляя. 
+        Именно в этом сила сайта, созданного по принципу «mini для всех».
+      </p>
+
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        В минимализме нет ничего лишнего — значит, внимание пользователя сосредоточено на том, 
+        что действительно важно: на вашем продукте, смысле, идее. Такой сайт легко воспринимается, 
+        быстро загружается, интуитивно понятен. Он работает одинаково хорошо на любом устройстве 
+        и не требует от человека усилий, чтобы разобраться.
+      </p>
+
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        Минимализм даёт привилегии всем:
+      </p>
+
+      <ul class="list-disc pl-6 text-base md:text-lg leading-relaxed mb-6 space-y-2">
+        <li>Для бизнеса — подчёркивает серьёзность, современность и уверенность.</li>
+        <li>Для посетителя — создаёт спокойное, логичное и комфортное пространство.</li>
+        <li>Для бренда — помогает выстроить чистый визуальный язык, который легко запоминается.</li>
+        <li>Для скорости и SEO — минимальный вес и структурированный код делают сайт быстрым и видимым.</li>
+        <li>Для развития — минималистичная база легко масштабируется и адаптируется под новые задачи.</li>
+      </ul>
+
+      <p class="text-base md:text-lg leading-relaxed italic">
+        Мини — это не про «мало». Это про точно и чётко.
+      </p>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="bg-white py-6 mt-20">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-600">
+      © 2025 WEBORA. Все права защищены.
+    </div>
+  </footer>
+
+  <!-- Скрипт для мобильного меню -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

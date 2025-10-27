@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COLOR-BOOM</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Шрифт Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF4EF;
+    }
+    .text-dark-brown { color: #3B2F2F; }
+    .bg-light-beige { background-color: #F5EBDD; }
+    .bg-button-brown { background-color: #8B5E3C; }
+    .bg-button-brown:hover { background-color: #6B3E23; }
+  </style>
+</head>
+<body class="text-dark-brown">
+
+  <!-- Шапка -->
+  <header class="bg-white shadow py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <!-- Логотип -->
+      <div class="flex items-center space-x-2">
+      <img src="лого.jpg" alt="Логотип WEBORA" class="h-8 w-8">
+      <h1 class="text-2xl font-bold text-dark-brown">WEBORA</h1>
+    </div>
+
+      <!-- Кнопка для мобилок -->
+      <button id="menu-btn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+      </button>
+
+      <!-- Навигация -->
+      <nav id="menu" class="hidden md:flex space-x-6">
+        <a href="../index.html#home" class="text-dark-brown hover:text-yellow-700">Главная</a>
+      </nav>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-light-beige p-4 space-y-3">
+      <a href="../index.html#home" class="block text-dark-brown hover:text-yellow-700">Главная</a>
+    </div>
+  </header>
+
+  <!-- Контент -->
+  <section class="py-16 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-left">COLOR-BOOM</h2>
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        Минималистичные сайты, как правило, используют не более 2–3 основных цветов.
+      </p>
+
+      <p class="text-base md:text-lg leading-relaxed mb-2">Это могут быть:</p>
+      <ul class="list-disc pl-6 text-base md:text-lg leading-relaxed mb-10 space-y-1">
+        <li>Монохромные схемы (разные оттенки одного цвета)</li>
+        <li>Чёрно-белая гамма с акцентным цветом</li>
+        <li>Нейтральные цвета (серый, белый, бежевый) + яркий акцент</li>
+      </ul>
+
+      <p class="text-base md:text-lg leading-relaxed mb-2">
+        Цветовая гамма должна соответствовать характеру бренда и эмоциям, которые сайт хочет вызвать:
+      </p>
+      <ul class="list-disc pl-6 text-base md:text-lg leading-relaxed space-y-1">
+        <li>Чёрный, белый, серый — строгость, профессионализм, лаконичность</li>
+        <li>Пастельные цвета — мягкость, спокойствие, доверие</li>
+        <li>Яркие акценты (жёлтый, синий, коралловый) — энергия, инновационность, креативность</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="max-w-7xl mx-auto px-6 py-16 space-y-16">
+  <!-- Секция 1 -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 items-center">
+    <!-- Палитра 1 -->
+    <div class="space-y-4">
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #FFFFFF;"></div>
+        <div>
+          <div class="font-semibold">#FFFFFF</div>
+          <p class="text-sm text-gray-700">Фон</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #F4F4F5;"></div>
+        <div>
+          <div class="font-semibold">#F4F4F5</div>
+          <p class="text-sm text-gray-700">Секции/карточки</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #1E3A8A;"></div>
+        <div>
+          <div class="font-semibold">#1E3A8A</div>
+          <p class="text-sm text-gray-700">Акцент (кнопки, ссылки)</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #111827;"></div>
+        <div>
+          <div class="font-semibold">#111827</div>
+          <p class="text-sm text-gray-700">Основной текст</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #6B7280;"></div>
+        <div>
+          <div class="font-semibold">#6B7280</div>
+          <p class="text-sm text-gray-700">Вторичный текст</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Описание 1 -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Монохром и акцент:</h3>
+      <p class="mb-6 text-gray-700">Надёжность, строгость, современность</p>
+      <h3 class="text-xl font-semibold mb-4">Применение:</h3>
+      <p class="text-gray-700">Корпоративные сайты, портфолио</p>
+    </div>
+  </div>
+
+  <!-- Секция 2 -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 items-center">
+    <!-- Палитра 2 -->
+    <div class="space-y-4">
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #FDFBF7;"></div>
+        <div>
+          <div class="font-semibold">#FDFBF7</div>
+          <p class="text-sm text-gray-700">Фон</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #D6CEC3;"></div>
+        <div>
+          <div class="font-semibold">#D6CEC3</div>
+          <p class="text-sm text-gray-700">Подложки или рамки</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #6E7F5C;"></div>
+        <div>
+          <div class="font-semibold">#6E7F5C</div>
+          <p class="text-sm text-gray-700">Акцент (кнопки, ссылки)</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #3E3E3E;"></div>
+        <div>
+          <div class="font-semibold">#3E3E3E</div>
+          <p class="text-sm text-gray-700">Основной текст</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #A5A58D;"></div>
+        <div>
+          <div class="font-semibold">#A5A58D</div>
+          <p class="text-sm text-gray-700">Вторичный текст</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Описание 2 -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Натуральный минимализм:</h3>
+      <p class="mb-6 text-gray-700">Тепло, экологичность, спокойствие</p>
+      <h3 class="text-xl font-semibold mb-4">Применение:</h3>
+      <p class="text-gray-700">Блог, кафе, бренды</p>
+    </div>
+  </div>
+
+  <!-- Секция 3 -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 items-center">
+    <!-- Палитра 3 -->
+    <div class="space-y-4">
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #FFFFFF;"></div>
+        <div>
+          <div class="font-semibold">#FFFFFF</div>
+          <p class="text-sm text-gray-700">Фон</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #000000;"></div>
+        <div>
+          <div class="font-semibold">#000000</div>
+          <p class="text-sm text-gray-700">Текст и элементы</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #FDE047;"></div>
+        <div>
+          <div class="font-semibold">#FDE047</div>
+          <p class="text-sm text-gray-700">Акцент (кнопки, ссылки)</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #9CA3AF;"></div>
+        <div>
+          <div class="font-semibold">#9CA3AF</div>
+          <p class="text-sm text-gray-700">Нейтральный текст</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #F9FAFB;"></div>
+        <div>
+          <div class="font-semibold">#F9FAFB</div>
+          <p class="text-sm text-gray-700">Секции</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Описание 3 -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Черно-белый и акцент:</h3>
+      <p class="mb-6 text-gray-700">Дерзкий минимализм, энергия</p>
+      <h3 class="text-xl font-semibold mb-4">Применение:</h3>
+      <p class="text-gray-700">Креативные агенства, промо-сайты</p>
+    </div>
+  </div>
+
+  <!-- Секция 4 -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 items-center">
+    <!-- Палитра 4 -->
+    <div class="space-y-4">
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #F9FAFB;"></div>
+        <div>
+          <div class="font-semibold">#F9FAFB</div>
+          <p class="text-sm text-gray-700">Фон</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #D1D5DB;"></div>
+        <div>
+          <div class="font-semibold">#D1D5DB</div>
+          <p class="text-sm text-gray-700">Секции</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #10B981;"></div>
+        <div>
+          <div class="font-semibold">#10B981</div>
+          <p class="text-sm text-gray-700">Акцент</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #374151;"></div>
+        <div>
+          <div class="font-semibold">#374151</div>
+          <p class="text-sm text-gray-700">Заголовки</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #6B7280;"></div>
+        <div>
+          <div class="font-semibold">#6B7280</div>
+          <p class="text-sm text-gray-700">Текст</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Описание 4 -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Холодная нейральность:</h3>
+      <p class="mb-6 text-gray-700">Свежесть, технологичность</p>
+      <h3 class="text-xl font-semibold mb-4">Применение:</h3>
+      <p class="text-gray-700">SaaS, IT, диджитал-продукты</p>
+    </div>
+  </div>
+
+  <!-- Секция 5 -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 items-center">
+    <!-- Палитра 5 -->
+    <div class="space-y-4">
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #FFFFFF;"></div>
+        <div>
+          <div class="font-semibold">#FFFFFF</div>
+          <p class="text-sm text-gray-700">Фон</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #F3F4F6;"></div>
+        <div>
+          <div class="font-semibold">#F3F4F6</div>
+          <p class="text-sm text-gray-700">Секции</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #EFBCCF;"></div>
+        <div>
+          <div class="font-semibold">#EFBCCF</div>
+          <p class="text-sm text-gray-700">Акцент</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #1F2937;"></div>
+        <div>
+          <div class="font-semibold">#1F2937</div>
+          <p class="text-sm text-gray-700">Текст</p>
+        </div>
+      </div>
+
+      <div class="flex items-start space-x-3">
+        <div class="w-5 h-5 rounded-full border-2 border-black" style="background-color: #9CA3AF;"></div>
+        <div>
+          <div class="font-semibold">#9CA3AF</div>
+          <p class="text-sm text-gray-700">Вторичный текст</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Описание 5 -->
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Пудровый акцент:</h3>
+      <p class="mb-6 text-gray-700">Нежность, стиль, современность</p>
+      <h3 class="text-xl font-semibold mb-4">Применение:</h3>
+      <p class="text-gray-700">Дизайн, брендинг, портфолио</p>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Подвал -->
+  <footer class="bg-white py-6 mt-20">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-600">
+      © 2025 WEBORA. Все права защищены.
+    </div>
+  </footer>
+
+  <!-- Скрипт для мобильного меню -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>

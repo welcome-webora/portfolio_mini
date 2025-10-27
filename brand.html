@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Эстетика и брендинг</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Шрифт Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #FAF4EF;
+    }
+    .text-dark-brown { color: #3B2F2F; }
+    .bg-light-beige { background-color: #F5EBDD; }
+    .bg-button-brown { background-color: #8B5E3C; }
+    .bg-button-brown:hover { background-color: #6B3E23; }
+  </style>
+</head>
+<body class="text-dark-brown">
+
+  <!-- Шапка -->
+  <header class="bg-white shadow py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <!-- Логотип -->
+     <div class="flex items-center space-x-2">
+      <img src="лого.jpg" alt="Логотип WEBORA" class="h-8 w-8">
+      <h1 class="text-2xl font-bold text-dark-brown">WEBORA</h1>
+    </div>
+      <!-- Кнопка для мобилок -->
+      <button id="menu-btn" class="md:hidden flex flex-col space-y-1 focus:outline-none">
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+        <span class="block w-6 h-0.5 bg-dark-brown"></span>
+      </button>
+
+      <!-- Навигация -->
+      <nav id="menu" class="hidden md:flex space-x-6">
+        <a href="../index.html#home" class="text-dark-brown hover:text-yellow-700">Главная</a>
+      </nav>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-light-beige p-4 space-y-3">
+      <a href="../index.html#home" class="block text-dark-brown hover:text-yellow-700">Главная</a>
+    </div>
+  </header>
+
+  <!-- Контент -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6 text-left">Эстетика и брендинг</h2>
+      
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        В минимализме каждый элемент несёт смысл. Нет случайных цветов, шрифтов или форм — всё подчинено единому стилю, который отражает характер бренда.
+      </p>
+
+      <p class="text-base md:text-lg leading-relaxed mb-6">
+        Минималистичный сайт — это чистое полотно, на котором бренд проявляется через детали: лаконичную типографику, сдержанную палитру, ритм и баланс. Такой подход усиливает узнаваемость и вызывает доверие.
+      </p>
+      
+      <!-- Два блока -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 mt-10">
+        <div class="p-6 bg-light-beige rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-4">Почему это важно</h3>
+          <ul class="list-disc pl-6 space-y-2 text-gray-700">
+            <li>Фокус на ценности бренда, а не на визуальном шуме</li>
+            <li>Создание целостного визуального языка</li>
+            <li>Лёгкое восприятие и запоминаемость</li>
+          </ul>
+        </div>
+        
+        <div class="p-6 bg-light-beige rounded-lg shadow">
+          <h3 class="text-xl font-semibold mb-4">Принципы эстетики</h3>
+          <ul class="list-disc pl-6 space-y-2 text-gray-700">
+            <li>Ограниченная палитра и продуманные акценты</li>
+            <li>Чёткая иерархия контента</li>
+            <li>Баланс пустого пространства и информации</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="text-base md:text-lg leading-relaxed italic mt-10">
+        Минимализм в брендинге — это не про пустоту, а про точность.
+      </p>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer class="bg-white py-6 mt-20">
+    <div class="max-w-6xl mx-auto px-6 text-center text-sm text-gray-600">
+      © 2025 WEBORA. Все права защищены.
+    </div>
+  </footer>
+
+  <!-- Скрипт для меню -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
